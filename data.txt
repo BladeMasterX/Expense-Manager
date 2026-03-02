@@ -1,0 +1,6 @@
+Clothing:1000:Clothing
+Pizza:150:Food
+Mobile phone:13000:Gadgets
+::
+::
+::
